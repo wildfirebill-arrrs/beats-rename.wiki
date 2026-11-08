@@ -9,7 +9,7 @@
 mkdir -p ~/apps && cd ~/apps
 git clone https://github.com/wildfirebill-arrrs/beats-rename.git
 cd beats-rename
-npm install --production
+npm install --omit=dev
 ```
 
 ## Run
@@ -33,7 +33,7 @@ pm2 save
 ```bash
 cd ~/apps/beats-rename
 git pull
-npm install --production
+npm install --omit=dev
 # restart the app
 ```
 
